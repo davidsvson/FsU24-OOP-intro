@@ -1,28 +1,34 @@
 package org.example;
 
+// KLass = en mall/beskrivning/ritning över hur objekten ser ut. Klassen skapar inget objekt
 public class Person {
     private String name;
     private int birthYear;
     private Job job;
 
-    public Job getJob() {
-        return job;
-    }
-
-    public void setJob(Job job) {
-        this.job = job;
-    }
-
+    //Konstruktör (som en funktion som används för att skapa objekt)
     public Person(String name, int birthYear) {
         this.name = name;
         this.birthYear = birthYear;
+        // komposittion av objekt, en person HAR ett job
         this.job = null;
     }
 
+    // går bra att ha flera olika konstruktörer
     public Person() {
         this.name = "";
         this.birthYear = 0;
         this.job = null;
+    }
+
+    //getter - kapslar in åtkomsten
+    public Job getJob() {
+        return job;
+    }
+
+    //getter - kapslar in förändringar
+    public void setJob(Job job) {
+        this.job = job;
     }
 
     public String getName() {

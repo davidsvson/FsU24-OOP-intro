@@ -2,9 +2,12 @@ package org.example;
 
 public class Main {
     public static void main(String[] args) {
+
+        // här skapas objekt utifrån klasserna. Endast är "new" används skapas ett nytt objekt
         Person p1 = new Person("David", 1977);
         Person p2 = new Person("Susan", 1984);
 
+        // inget nytt objekt skapas, både p3 och p2 refererar till samma objekt
         Person p3 = p2;
 
         System.out.println(p1.getName());
@@ -21,6 +24,7 @@ public class Main {
         p2.greet();
 
         System.out.println(p1);
+
 
         Job job1 = new Job("intel", 1000.0);
 
